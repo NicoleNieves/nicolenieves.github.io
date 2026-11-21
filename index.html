@@ -235,6 +235,17 @@ function renderBisaProcess(projectId) {
     section.className = 'process-part';
     const heading = document.createElement('h3');
     heading.textContent = 'Concept Art & Visual Exploration';
+    const filmHeading = document.createElement('h3');
+    filmHeading.textContent = 'Watch the Film';
+    filmHeading.style.margin = '0 0 14px';
+    const filmFrame = document.createElement('iframe');
+    filmFrame.src = 'https://www.youtube-nocookie.com/embed/qAZP5wViPT8';
+    filmFrame.title = 'My World — Animated Short Film';
+    filmFrame.loading = 'lazy';
+    filmFrame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    filmFrame.allowFullscreen = true;
+    filmFrame.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#100d17;margin-bottom:28px';
+    section.append(filmHeading, filmFrame);
     section.append(heading, createBisaGallery([
   {
     "src": "assets/my-world/dining-room.webp",
