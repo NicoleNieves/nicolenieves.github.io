@@ -260,9 +260,13 @@ function renderBisaProcess(projectId) {
     for (const name of ['3d-clip-1.mp4','3d-clip-2.mp4']) {
       const video = document.createElement('video');
       video.src = 'assets/' + name;
-      video.controls = true;
+      video.controls = false;
+      video.autoplay = true;
+      video.loop = true;
+      video.defaultMuted = true;
+      video.muted = true;
       video.playsInline = true;
-      video.preload = 'metadata';
+      video.preload = 'auto';
       gallery.append(video);
     }
     process.append(gallery);
